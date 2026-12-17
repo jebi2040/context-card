@@ -1,0 +1,8 @@
+{
+  "name": "context-card",
+  "version": "1.0.0",
+  "engines": { "claude-code": ">=2.1.333" },
+  "description": "입력창 위에 컨텍스트 사용량(%)과 항목별 내역을 항상 표시합니다",
+  "author": { "name": "jebi2040" },
+  "types": "./types/index.d.ts"
+}
